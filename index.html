@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Evelyn Vance, MD | Elite Diabetes Care & Endocrinology</title>
+  <meta name="description" content="Schedule appointments, consult our diabetes medical AI chatbot, and log blood sugar levels with Metropolis' leading Endocrinologist Dr. Evelyn Vance.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🩺</text></svg>">
+  <link rel="stylesheet" href="./styles.css">
+  <!-- FontAwesome Icons for clinic/medical iconography -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Animated Background Blobs -->
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+  <div class="bg-blob blob-3"></div>
+  <!-- Navigation Bar -->
+  <header class="navbar glass-card">
+    <div class="container">
+      <a href="#hero" class="logo">
+        <i class="fa-solid fa-house-chimney-medical"></i>
+        <span>Vance Diabetes Clinic</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#specialties">Specialties</a></li>
+          <li><a href="#about">About Dr. Vance</a></li>
+          <li><a href="#tracker">Glucose Tracker</a></li>
+          <li><a href="#booking">Book Appointment</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fa-regular fa-moon"></i>
+          <i class="fa-regular fa-sun"></i>
+        </button>
+        <a href="#booking" class="btn btn-primary">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-left">
+          <div class="hero-badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Board-Certified Endocrinologist</span>
+          </div>
+          <h1 class="hero-title">Empowering Your <span>Diabetes Management</span> Journey</h1>
+          <p class="hero-text">
+            Meet Dr. Evelyn Vance, MD. Dedicated to personalized, state-of-the-art endocrine care, clinical excellence, and advanced continuous glucose monitoring support. Let's build your pathway to optimal health together.
+          </p>
+          <div class="hero-buttons">
+            <a href="#booking" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Consultation</a>
+            <a href="#tracker" class="btn btn-outline">Analyze Blood Sugar</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>15+</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+              <h3>4.8k+</h3>
+              <p>Patients Treated</p>
+            </div>
+            <div class="stat-item">
+              <h3>99%</h3>
+              <p>Patient Satisfaction</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper reveal-right">
+          <div class="hero-image-bg"></div>
+          <div class="hero-image">
+            <img src="./dr_vance.png" alt="Dr. Evelyn Vance, Endocrinologist" fetchpriority="high">
+          </div>
+          <!-- Floating Interactive Card -->
+          <div class="hero-floating-card glass-card">
+            <div class="floating-icon">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <div class="floating-info">
+              <h4>Direct Care Philosophy</h4>
+              <p>Personalized glucose profiling</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specialties / Clinic Services -->
+    <section id="specialties" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Clinical Expertise</span>
+          <h2 class="section-title">Specialized Endocrine Services</h2>
+          <p class="section-subtitle">We deploy advanced therapies and diagnostics tailored to support unique glucose regulation profiles.</p>
+        </div>
+
+        <div class="specialties-grid">
+          <!-- Card 1 -->
+          <div class="specialty-card glass-card reveal-up reveal-delay-1">
+            <div class="specialty-icon">
+              <i class="fa-solid fa-droplet"></i>
+            </div>
+            <h3>Type 1 Diabetes Care</h3>
+            <p>Advanced insulin pump instruction, hybrid closed-loop systems setup, and comprehensive continuous glucose sensor management.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="specialty-card glass-card reveal-up reveal-delay-2">
+            <div class="specialty-icon">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3>Type 2 Management</h3>
+            <p>Metabolic evaluations, target-driven pharmacological optimization, insulin resistance strategies, and cardiovascular risk reduction.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="specialty-card glass-card reveal-up reveal-delay-3">
+            <div class="specialty-icon">
+              <i class="fa-solid fa-person-pregnant"></i>
+            </div>
+            <h3>Gestational Diabetes</h3>
+            <p>Maternal-fetal glycemic targets monitoring, tailored dietary counseling, and safe metabolic support plans during pregnancy.</p>
+          </div>
+          <!-- Card 4 -->
+          <div class="specialty-card glass-card reveal-up reveal-delay-4">
+            <div class="specialty-icon">
+              <i class="fa-solid fa-apple-whole"></i>
+            </div>
+            <h3>Nutritional Therapy</h3>
+            <p>Individualized carbohydrate counts instruction, glycemic index training, and functional diabetic meal planning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Credentials -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="reveal-left">
+          <span class="section-tag">Meet the Doctor</span>
+          <h2 class="section-title">Dr. Evelyn Vance, MD</h2>
+          <p class="hero-text" style="margin-bottom: 20px;">
+            Dr. Vance completed her fellowship in Endocrinology, Diabetes, and Metabolism at Johns Hopkins Hospital and has since led clinical trials in next-generation Continuous Glucose Monitors (CGM).
+          </p>
+          <p class="hero-text" style="margin-bottom: 24px;">
+            "My mission is to eliminate the guesswork of diabetes management by integrating state-of-the-art medical technology with active, understanding clinical partnerships."
+          </p>
+          
+          <div class="about-features">
+            <div class="about-feature-item">
+              <div class="feature-tick"><i class="fa-solid fa-check"></i></div>
+              <div class="feature-info">
+                <h4>CGM & Pump Certifications</h4>
+                <p>Expertise in Dexcom, FreeStyle Libre, Omnipod, and Medtronic systems.</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <div class="feature-tick"><i class="fa-solid fa-check"></i></div>
+              <div class="feature-info">
+                <h4>Comprehensive Thyroid & Hormone Care</h4>
+                <p>Advanced diagnostic services for related metabolic conditions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card reveal-right" style="padding: 40px;">
+          <h3>Professional Milestones</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2018 - Present</div>
+              <div class="timeline-title">Medical Director, Vance Diabetes Center</div>
+              <div class="timeline-desc">Leading integrated care team offering clinical and nutritional services.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2013 - 2018</div>
+              <div class="timeline-title">Associate Professor of Endocrinology</div>
+              <div class="timeline-desc">Teaching hospital faculty instructing clinical endocrine fellows.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2009 - 2013</div>
+              <div class="timeline-title">Endocrine Fellowship - Johns Hopkins Hospital</div>
+              <div class="timeline-desc">Specialized research on clinical insulin pump feedback algorithms.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blood Sugar Evaluator -->
+    <section id="tracker" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Interactive Tool</span>
+          <h2 class="section-title">Blood Glucose Quick-Evaluator</h2>
+          <p class="section-subtitle">Enter a recent capillary or CGM reading to evaluate standard clinical threshold target categories.</p>
+        </div>
+
+        <div class="tracker-wrapper">
+          <!-- Form Card -->
+          <div class="tracker-form-card glass-card reveal-left">
+            <h3>Input Glucose Level</h3>
+            <p style="color: var(--text-muted); margin-bottom: 24px;">Complete fields to evaluate against general ADA glycemic guidelines.</p>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tracker-value">Blood Sugar Value</label>
+                <input type="number" id="tracker-value" class="form-control" placeholder="e.g. 110" step="any" required>
+              </div>
+              <div class="form-group">
+                <label for="tracker-unit">Measurement Unit</label>
+                <select id="tracker-unit" class="form-control">
+                  <option value="mg" selected>mg/dL (Standard US)</option>
+                  <option value="mmol">mmol/L (International)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="tracker-time">When was this test taken?</label>
+              <select id="tracker-time" class="form-control">
+                <option value="fasting" selected>Fasting (Morning, before eating)</option>
+                <option value="postmeal">Post-Meal (1-2 hours after food)</option>
+                <option value="bedtime">Bedtime / Random</option>
+              </select>
+            </div>
+
+            <button type="button" id="evaluate-tracker-btn" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+              <i class="fa-solid fa-wave-square"></i> Evaluate Level
+            </button>
+          </div>
+
+          <!-- Result Card -->
+          <div class="tracker-result-card glass-card reveal-right" id="tracker-result-box">
+            <!-- Initial State Placeholder -->
+            <div id="result-placeholder" class="result-placeholder">
+              <i class="fa-solid fa-heart-pulse"></i>
+              <h3>Awaiting Evaluation</h3>
+              <p>Input your reading and click 'Evaluate Level' to display clinical guidelines and status indicators.</p>
+            </div>
+
+            <!-- Calculated Output -->
+            <div id="result-display" class="result-display">
+              <span class="result-badge" id="res-badge">Optimal</span>
+              <div class="result-value-box">
+                <span class="result-value" id="res-val">105</span>
+                <span class="result-unit" id="res-unit">mg/dL</span>
+              </div>
+              <h4 class="result-verdict" id="res-verdict">Normal Fasting Level</h4>
+              <p class="result-suggestion" id="res-suggest">Your blood sugar is in the target range. Keep up your balanced meal routine.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Booking System -->
+    <section id="booking" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Online Booking</span>
+          <h2 class="section-title">Schedule Your Consultation</h2>
+          <p class="section-subtitle">Secure a convenient virtual telehealth or physical clinic slot with Dr. Vance in real-time.</p>
+        </div>
+
+        <div class="booking-container glass-card reveal-scale" style="padding: 40px;">
+          <!-- Navigation Tabs -->
+          <div class="booking-tabs">
+            <button type="button" class="booking-tab active" id="tab-book">
+              <i class="fa-regular fa-calendar-days"></i> Book a Session
+            </button>
+            <button type="button" class="booking-tab" id="tab-dashboard">
+              <i class="fa-solid fa-folder-open"></i> My Bookings
+            </button>
+          </div>
+
+          <!-- PANE 1: Book a session flow -->
+          <div class="booking-pane active" id="pane-book">
+            <div class="booking-flow">
+              <!-- Left Column: Calendar & Time Slots -->
+              <div>
+                <div class="calendar-widget">
+                  <div class="calendar-header">
+                    <button type="button" class="calendar-nav-btn" id="prev-month" aria-label="Previous Month"><i class="fa-solid fa-chevron-left"></i></button>
+                    <h4 id="month-year-label">June 2026</h4>
+                    <button type="button" class="calendar-nav-btn" id="next-month" aria-label="Next Month"><i class="fa-solid fa-chevron-right"></i></button>
+                  </div>
+                  <div class="calendar-grid" id="calendar-days">
+                    <!-- Days dynamically added in JS -->
+                  </div>
+                </div>
+
+                <div class="slots-container" style="margin-top: 30px;">
+                  <h4 id="slots-title">Available Slots</h4>
+                  <div class="slots-grid" id="slots-grid">
+                    <!-- Time slots buttons added in JS -->
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Booking Details Form -->
+              <form id="booking-form">
+                <h3 style="margin-bottom: 20px;">Patient Credentials</h3>
+                
+                <div class="form-group">
+                  <label for="patient-name">Full Name</label>
+                  <input type="text" id="patient-name" class="form-control" placeholder="John Doe" required>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="patient-email">Email Address</label>
+                    <input type="email" id="patient-email" class="form-control" placeholder="john@example.com" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="patient-phone">Phone Number</label>
+                    <input type="tel" id="patient-phone" class="form-control" placeholder="(555) 000-0000" required>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="consult-type">Appointment Type</label>
+                    <select id="consult-type" class="form-control">
+                      <option value="in-person">In-Person Visit</option>
+                      <option value="telehealth" selected>Telehealth Video Consult</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="diabetes-type">Diabetes Profile</label>
+                    <select id="diabetes-type" class="form-control">
+                      <option value="Type 2">Type 2 Diabetes</option>
+                      <option value="Type 1">Type 1 Diabetes</option>
+                      <option value="Gestational">Gestational Diabetes</option>
+                      <option value="Prediabetes">Prediabetes / Other</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="appointment-notes">Additional Notes / Symptoms (Optional)</label>
+                  <textarea id="appointment-notes" class="form-control" rows="3" placeholder="Specify any current medications or symptoms..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">
+                  <i class="fa-solid fa-check-double"></i> Confirm Clinic Appointment
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- PANE 2: My Bookings Dashboard -->
+          <div class="booking-pane" id="pane-dashboard">
+            <div id="dashboard-container">
+              <!-- Grid elements loaded in JS from localStorage -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#hero" class="logo footer-logo">
+          <i class="fa-solid fa-house-chimney-medical"></i>
+          <span>Vance Clinic</span>
+        </a>
+        <p class="footer-desc">
+          Professional endocrinology care and state-of-the-art CGM therapy solutions to stabilize glycemic paths.
+        </p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#specialties">Services</a></li>
+          <li><a href="#about">About Doctor</a></li>
+          <li><a href="#tracker">Glucose Evaluator</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Patient Help</h4>
+        <ul class="footer-links">
+          <li><a href="#booking">Book Appointment</a></li>
+          <li><a href="#" onclick="handleChipClick('hypo'); return false;">Hypoglycemia Protocol</a></li>
+          <li><a href="#" onclick="handleChipClick('diet'); return false;">Diabetic Meal Guides</a></li>
+          <li><a href="#tracker">Tracker Dashboard</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Suite 210, 450 Medical Plaza, Metropolis</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>(555) 123-4567</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>care@vancediabetes.com</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Vance Diabetes Clinic. All rights reserved.</p>
+      <p>
+        <span style="color: var(--text-muted);">Disclaimer: This website template represents clinical profiles for demonstration purposes only.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Booking Success Modal -->
+  <div class="modal" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content glass-card">
+      <div class="modal-icon">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <h3 id="modal-title">Appointment Secured!</h3>
+      <p>Your session details have been registered. A confirmation copy will be simulated and sent to your email.</p>
+      
+      <div class="booking-summary-box">
+        <div class="summary-row">
+          <span class="summary-label">Reference ID</span>
+          <span class="summary-val" id="summary-id">DB-00000</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Service Type</span>
+          <span class="summary-val" id="summary-type">Telehealth Consultation</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Time & Date</span>
+          <span class="summary-val" id="summary-date">October 12 at 10:00 AM</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">Patient</span>
+          <span class="summary-val" id="summary-patient">John Doe</span>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary" id="close-modal-btn" style="width: 100%;">
+        Got it, Thank you
+      </button>
+    </div>
+  </div>
+
+  <!-- Simulated AI Chatbot Floating Interface -->
+  <button type="button" class="chatbot-trigger" id="chat-trigger" aria-label="Open Diabetes Care AI Chatbot">
+    <i class="fa-solid fa-comment-medical"></i>
+  </button>
+
+  <div class="chatbot-panel glass-card" id="chat-panel">
+    <div class="chatbot-header">
+      <div class="chatbot-intro">
+        <div class="chatbot-avatar">
+          <i class="fa-solid fa-user-doctor"></i>
+        </div>
+        <div class="chatbot-details">
+          <h4>Vance Medical AI</h4>
+          <span class="chatbot-status">
+            <span class="status-dot"></span>
+            Online Assistant
+          </span>
+        </div>
+      </div>
+      <button type="button" class="chatbot-close" id="chat-close" aria-label="Close chatbot">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Chat Messages -->
+    <div class="chatbot-body" id="chat-body-messages">
+      <div class="chat-disclaimer">
+        💡 <strong>Medical Disclaimer:</strong> This chatbot provides general diabetes information and answers clinic questions. In case of emergency, please dial 911 immediately.
+      </div>
+      <div class="chat-msg chat-msg-bot">
+        Hello! I am Dr. Vance's Clinic Assistant. How can I help you manage your diabetes, diet, or scheduling today?
+      </div>
+    </div>
+
+    <!-- Quick action chips -->
+    <div class="chat-suggestions">
+      <button type="button" class="suggestion-chip" onclick="handleChipClick('hypo')">Low sugar help (Hypo)</button>
+      <button type="button" class="suggestion-chip" onclick="handleChipClick('hyper')">High sugar help (Hyper)</button>
+      <button type="button" class="suggestion-chip" onclick="handleChipClick('diet')">Diabetic Diet tips</button>
+      <button type="button" class="suggestion-chip" onclick="handleChipClick('book')">Book Appointment</button>
+    </div>
+
+    <!-- Chat Input Form -->
+    <form class="chatbot-footer" id="chat-form-container">
+      <input type="text" class="chat-input" id="chat-text-input" placeholder="Type a message..." aria-label="Type message to chatbot" required>
+      <button type="submit" class="chat-send-btn" aria-label="Send message">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </form>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

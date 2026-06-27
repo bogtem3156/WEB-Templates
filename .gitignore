@@ -1,0 +1,10 @@
+# Vercel & Deployment
+.vercel
+.env
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
