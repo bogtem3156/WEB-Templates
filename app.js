@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initMobileMenu();
   initCalendar();
   initBookingSystem();
   initTracker();
@@ -7,6 +8,32 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollReveal();
   initActiveNavLinks();
 });
+
+function initMobileMenu() {
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const navLinks = document.querySelector('.nav-links');
+  if (!menuBtn || !navLinks) return;
+
+  menuBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('show-mobile');
+    const icon = menuBtn.querySelector('i');
+    if (icon) {
+      if (navLinks.classList.contains('show-mobile')) {
+        icon.className = 'fa-solid fa-xmark';
+      } else {
+        icon.className = 'fa-solid fa-bars';
+      }
+    }
+  });
+
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('show-mobile');
+      const icon = menuBtn.querySelector('i');
+      if (icon) icon.className = 'fa-solid fa-bars';
+    });
+  });
+}
 
 /* ==========================================
    1. Theme Management (Light/Dark Mode)
@@ -16,7 +43,10 @@ function initTheme() {
   if (!themeToggle) return;
 
   // Check saved theme or system default
-  const savedTheme = localStorage.getItem('vance-theme');
+  let savedTheme = null;
+  try {
+    savedTheme = localStorage.getItem('vance-theme');
+  } catch (e) {}
   const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   
   if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
@@ -28,7 +58,9 @@ function initTheme() {
   themeToggle.addEventListener('click', () => {
     document.body.classList.toggle('dark-theme');
     const isDark = document.body.classList.contains('dark-theme');
-    localStorage.setItem('vance-theme', isDark ? 'dark' : 'light');
+    try {
+      localStorage.setItem('vance-theme', isDark ? 'dark' : 'light');
+    } catch (e) {}
   });
 }
 
@@ -379,12 +411,18 @@ window.cancelBooking = function(bookingId) {
 
 // Storage Helpers
 function getStoredBookings() {
-  const data = localStorage.getItem('diabetes_doctor_bookings');
-  return data ? JSON.parse(data) : [];
+  try {
+    const data = localStorage.getItem('diabetes_doctor_bookings');
+    return data ? JSON.parse(data) : [];
+  } catch (e) {
+    return [];
+  }
 }
 
 function saveStoredBookings(bookings) {
-  localStorage.setItem('diabetes_doctor_bookings', JSON.stringify(bookings));
+  try {
+    localStorage.setItem('diabetes_doctor_bookings', JSON.stringify(bookings));
+  } catch (e) {}
 }
 
 function getISOFormat(date) {
@@ -399,7 +437,17 @@ function getISOFormat(date) {
    ========================================== */
 function initTracker() {
   const evalBtn = document.getElementById('evaluate-tracker-btn');
+  const bsInput = document.getElementById('tracker-value');
   if (!evalBtn) return;
+
+  if (bsInput) {
+    bsInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        evalBtn.click();
+      }
+    });
+  }
 
   evalBtn.addEventListener('click', () => {
     const bsValueInput = document.getElementById('tracker-value').value;
